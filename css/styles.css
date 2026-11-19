@@ -599,3 +599,171 @@
     }
   }
 }
+
+
+/* ==========================================
+   MODULE 3 - RESPONSIVE LAYOUT EXTENSIONS
+   Builds on the Module 2 cascade layers
+   ========================================== */
+
+/* Flexible, content-aware page layouts */
+@layer layout {
+  .container {
+    inline-size: min(calc(100% - 2rem), 72rem);
+    margin-inline: auto;
+  }
+
+  .page-content {
+    padding-block: clamp(1.5rem, 4vw, 3rem);
+  }
+
+  .page-intro {
+    max-inline-size: 47rem;
+    margin-block-end: clamp(1.5rem, 3vw, 2.5rem);
+  }
+
+  .section + .section {
+    margin-block-start: clamp(1.5rem, 3vw, 2.5rem);
+  }
+
+  .hero,
+  .split {
+    gap: clamp(1rem, 3vw, 2rem);
+  }
+
+  .hero > *,
+  .split > * {
+    min-inline-size: 0;
+  }
+
+  /* Intrinsic Grid pattern 1: learning topic cards */
+  .topic-grid {
+    grid-template-columns:
+      repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+    gap: clamp(1rem, 2vw, 2rem);
+  }
+
+  /* Intrinsic Grid pattern 2: lesson examples */
+  .example-grid {
+    grid-template-columns:
+      repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+    gap: var(--space-medium);
+  }
+
+  /* Additional flexible grids */
+  .device-grid {
+    grid-template-columns:
+      repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+  }
+
+  .resource-list {
+    grid-template-columns:
+      repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  }
+
+  .site-header__inner {
+    padding-block: clamp(1rem, 2vw, 1.5rem);
+  }
+
+  /* Allow room for the long site title,
+     navigation links, and side-by-side content. */
+  @media (min-width: 70rem) {
+    .site-header__inner {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .hero,
+    .split {
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+/* Components, container queries, and preferences */
+@layer components {
+  .site-nav__list {
+    column-gap: clamp(0.25rem, 1vw, 0.75rem);
+    row-gap: var(--space-small);
+  }
+
+  .site-nav__link {
+    padding-inline: 0.5rem;
+    padding-block: 0.4rem;
+  }
+
+  .topic-card {
+    padding: clamp(0.85rem, 1.2vw, 1.3rem);
+  }
+
+  .topic-card__link {
+    margin-block-start: var(--space-medium);
+  }
+
+  .callout {
+    border-left: 0;
+    border-inline-start: 4px solid var(--color-primary);
+  }
+
+  .external-resources {
+    padding-left: 0;
+    padding-inline-start: var(--space-large);
+  }
+
+  .code-example {
+    max-inline-size: 100%;
+    min-inline-size: 0;
+    overflow-x: auto;
+  }
+
+  @media (min-width: 70rem) {
+    .site-nav {
+      inline-size: auto;
+    }
+  }
+
+  /* Functional default cards remain in place.
+     Container queries are an enhancement. */
+  @supports (container-type: inline-size) {
+    .topic-grid,
+    .resource-list {
+      container-type: inline-size;
+      container-name: card-region;
+    }
+
+    /* Card contents align when their containing
+       region has enough available space. */
+    @container card-region (min-width: 40rem) {
+      .topic-card {
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        row-gap: var(--space-small);
+      }
+
+      .topic-card__link {
+        align-self: end;
+        justify-self: start;
+      }
+    }
+  }
+
+  /* Subtle interaction transitions */
+  .topic-card,
+  .button,
+  .site-nav__link {
+    transition:
+      background-color 180ms ease,
+      color 180ms ease;
+  }
+
+  /* Respect visitors who prefer less motion */
+  @media (prefers-reduced-motion: reduce) {
+    .topic-card,
+    .button,
+    .site-nav__link {
+      transition: none;
+    }
+  }
+}
