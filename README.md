@@ -60,3 +60,10 @@ No JavaScript, backend, or additional installation is required.
 
 **Published Website:** https://rahilsingh2003.github.io/beginner-web-design/
 
+### Module 5 - Accessibility Conformance and Inclusive Quality
+
+Reviewed and corrected diagram markup, validated all five HTML pages, and completed automated and manual accessibility testing.
+
+All five pages passed W3C HTML validation and scored 100/100 on Lighthouse Accessibility. Testing also covered keyboard navigation, responsive reflow, browser zoom, text spacing, color contrast, reduced motion, and accessibility-tree sampling.
+
+See `docs/MODULE5_ACCESSIBILITY_REPORT.md` for the testing results, remediation log, conformance summary, and limitations.
