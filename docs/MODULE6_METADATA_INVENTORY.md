@@ -95,8 +95,8 @@ Each page has a main heading and internal navigation links that help visitors fi
 **CSS Basics**
 
 - Main heading: CSS Basics
-- Internal link 1: Learn More (Responsive Design card) - `responsive-design.html`
-- Internal link 2: Learn More (Accessibility card) - `accessibility.html`
+- Internal link 1: Learn Responsive Design - `responsive-design.html`
+- Internal link 2: Learn Accessibility - `accessibility.html`
 
 **Responsive Design**
 
@@ -150,9 +150,9 @@ I plan to make the homepage the primary shareable page because it introduces the
 
 **Open Graph type:** `website`
 
-**Planned Open Graph image:** A PNG social-preview graphic based on the original webpage anatomy illustration.
+**Open Graph image:** The original `images/webpage-anatomy.svg` illustration.
 
-The website currently has the SVG illustration, but a separate social-preview PNG has not been created yet. I'll decide whether to create one based on the final deliverable requirements.
+I decided to reuse the existing SVG instead of creating a separate PNG. The image is relevant to the homepage and already works as an educational illustration. However, some social platforms may not support SVG previews, so a PNG could be considered in the future if broader compatibility becomes necessary.
 
 I'll also check that the metadata accurately represents the homepage and that any image URL is publicly accessible.
 

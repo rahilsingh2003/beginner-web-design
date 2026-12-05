@@ -41,10 +41,10 @@ Improved the typography system, introduced an informative SVG image, refined dia
 
 See:
 
-- `docs/RESPONSIVE_TESTING.md`
-- `docs/ASSET_INVENTORY.md`
-- `docs/MEDIA_TYPOGRAPHY_NOTES.md`
-- `docs/MODULE4_TESTING.md`
+- docs/MODULE3_RESPONSIVE_TESTING.md
+- docs/MODULE4_ASSET_INVENTORY.md
+- docs/MODULE4_MEDIA_TYPOGRAPHY_NOTES.md
+- docs/MODULE4_TESTING.md`
 
 ## How to Run
 
