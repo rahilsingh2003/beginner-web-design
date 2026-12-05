@@ -67,3 +67,13 @@ Reviewed and corrected diagram markup, validated all five HTML pages, and comple
 All five pages passed W3C HTML validation and scored 100/100 on Lighthouse Accessibility. Testing also covered keyboard navigation, responsive reflow, browser zoom, text spacing, color contrast, reduced motion, and accessibility-tree sampling.
 
 See `docs/MODULE5_ACCESSIBILITY_REPORT.md` for the testing results, remediation log, conformance summary, and limitations.
+
+### Module 6 - Discoverability and Structured Content
+
+Reviewed page titles, descriptions, headings, internal links, and image context across the five-page website.
+
+Added page-specific canonical URLs, homepage Open Graph metadata, and WebSite JSON-LD structured data. Improved two lesson links to make their destinations clearer.
+
+All five updated HTML pages passed W3C validation with zero errors and warnings. The homepage structured data also passed the Schema.org Validator with zero errors and warnings.
+
+See `docs/MODULE6_METADATA_INVENTORY.md` for the page inventory, canonical and sitemap decisions, testing results, and limitations.
